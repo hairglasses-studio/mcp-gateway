@@ -71,7 +71,7 @@ func rolePolicyRole(policy RolePolicyV1, role string) (RolePolicyRoleV1, bool) {
 }
 
 func TestGatewayIdentityHelpers(t *testing.T) {
-	if got := DefaultHostID("ArchGlasses", ""); got != "host:archglasses" {
+	if got := DefaultHostID("WorkStation", ""); got != "host:workstation" {
 		t.Fatalf("host id = %q", got)
 	}
 	if got := DefaultHostID("ignored", "100.64.0.1"); got != "tailnet:100.64.0.1" {
