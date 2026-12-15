@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/hairglasses-studio/mcp-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-studio/mcp-gateway/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/hairglasses-studio/mcp-gateway.svg)](https://pkg.go.dev/github.com/hairglasses-studio/mcp-gateway) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+> **[DEPRECATED / SUPERSEDED]:** Standalone `mcp-gateway` is deprecated and superseded by `mcpkit` (`pkg/gateway`). Retained for compatibility and reference only.
+
 A production-shaped JSON-RPC reverse-proxy gateway for [MCP](https://modelcontextprotocol.io)
 (Model Context Protocol) servers. It routes incoming tool calls to backend
 MCP servers by tool namespace, wrapping every request in a composable
